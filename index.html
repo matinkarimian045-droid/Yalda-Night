@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="شب یلدا : نیت کن و پیام امشب خودت را پیدا کن">
+  <meta name="theme-color" content="#061B16">
+  <title> شب یلدا</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <!-- Cinematic environment: layered, fixed, behind all content -->
+  <div class="env" aria-hidden="true">
+    <div class="env-base"></div>
+    <div class="lf lf-crimson"></div>
+    <div class="lf lf-emerald"></div>
+    <div class="lf lf-champagne"></div>
+    <div class="lf lf-ruby"></div>
+    <div class="particles" id="particles"></div>
+    <div class="grain"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <main class="screen" id="home">
+    <header class="brand">
+      <p class="wordmark">Yalda Night</p>
+      <p class="subtitle">شب قصه‌ها و آرزوها</p>
+    </header>
+
+    <div class="hero-stage">
+      <span class="halo" aria-hidden="true"></span>
+      <figure class="hero">
+        <img src="assets/images/hero-pomegranate.jpg" alt="انار باز با دانه‌های یاقوتی در نور شمع" width="800"
+          height="800" decoding="async" onerror="this.dataset.missing='1'; this.style.display='none'">
+        <span class="hero-fallback" aria-hidden="true">انار</span>
+      </figure>
+      <span class="hero-shadow" aria-hidden="true"></span>
+    </div>
+
+    <h1 class="headline">یک شب، هزار قصه، یک فال برای تو</h1>
+    <p class="lead">نیت کن و پیام امشب خودت را پیدا کن</p>
+
+    <div class="categories glass-panel" role="radiogroup" aria-label="انتخاب نوع فال">
+      <span class="cat-indicator" aria-hidden="true"></span>
+      <button type="button" class="category" role="radio" aria-checked="true" data-category="hafez">فال حافظ</button>
+      <button type="button" class="category" role="radio" aria-checked="false" data-category="love">فال عشق</button>
+      <button type="button" class="category" role="radio" aria-checked="false" data-category="hope">فال امید</button>
+    </div>
+
+    <button type="button" class="cta" id="start-btn">گرفتن فال من</button>
+  </main>
+
+  <dialog id="reveal" class="reveal-dialog" aria-labelledby="reveal-title">
+    <div class="reveal-panel glass-panel">
+      <button type="button" class="close" id="close-btn" aria-label="بستن">×</button>
+
+      <section data-stage="intention">
+        <h2 id="reveal-title" class="stage-title">نیت کن</h2>
+        <p class="stage-text">چشم‌هایت را لحظه‌ای ببند، نیت کن و آماده شو...</p>
+        <button type="button" class="cta" id="ready-btn">آماده‌ام</button>
+      </section>
+
+      <section data-stage="anticipation" hidden>
+        <div class="flame" aria-hidden="true"></div>
+        <p class="stage-text">فال تو در راه است...</p>
+      </section>
+
+      <section data-stage="result" hidden>
+        <p class="result-category" id="result-category"></p>
+        <h2 class="result-title" id="result-title"></h2>
+        <blockquote class="result-body" id="result-body"></blockquote>
+        <p class="result-interpretation" id="result-interpretation"></p>
+        <p class="result-closing" id="result-closing"></p>
+        <div class="result-actions">
+          <button type="button" class="pill" id="new-btn">دریافت فال جدید</button>
+          <button type="button" class="pill" id="copy-btn">کپی متن فال</button>
+          <button type="button" class="pill" id="share-btn">اشتراک‌گذاری فال</button>
+          <button type="button" class="pill ghost" id="home-btn">بازگشت به صفحه اصلی</button>
+        </div>
+      </section>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/fortunes.js"></script>
+  <script src="js/hafez-database.js"></script>
+  <script src="js/hafez-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
